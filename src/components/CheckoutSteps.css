@@ -1,0 +1,71 @@
+.checkout-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px 0;
+  position: relative;
+  width: 100%;
+}
+
+.checkout-step {
+  text-align: center;
+  position: relative;
+  flex: 1;
+}
+
+.step-circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+.step-circle.active {
+  background: #7a59ff;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0px 0px 10px rgba(122, 89, 255, 0.7);
+}
+
+.step-circle.completed {
+  background: #28a745;
+  color: white;
+}
+
+.step-label {
+  margin-top: 8px;
+  font-weight: 500;
+  color: #777;
+  transition: 0.3s;
+}
+
+.step-label.active-text {
+  color: #7a59ff;
+  font-weight: bold;
+}
+
+.step-label.completed-text {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.step-line {
+  height: 4px;
+  background: #ddd;
+  width: 100%;
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  z-index: -1;
+}
+
+.completed-line {
+  background: #28a745;
+}
