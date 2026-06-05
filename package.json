@@ -1,0 +1,9 @@
+{
+  "name": "ecommerce-frontend",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./vite-solution run dev",
+    "build": "npm --prefix ./vite-solution run build",
+    "preview": "npm --prefix ./vite-solution run preview"
+  }
+}
